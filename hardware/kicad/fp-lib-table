@@ -18,6 +18,6 @@
     (type "KiCad")
     (uri "${KIPRJMOD}/../../libraries/footprints/project_footprints.pretty")
     (options "")
-    (descr "Project-specific PCB footprints for can-RW")
+    (descr "Project-specific PCB footprints for can-rw")
   )
 )

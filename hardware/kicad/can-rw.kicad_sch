@@ -4,11 +4,11 @@
   (uuid "00000000-0000-0000-0000-000000000001")
   (paper "A4")
   (title_block
-    (title "can-RW")
+    (title "can-rw")
     (date "2026-05-11")
     (rev "v0.1")
     (company "leogoca")
-    (comment 1 "A devise made for reading and writting CAN bus SAEJ1939 messages.")
+    (comment 1 "A can bus reader and writter device that can read SAEJ1939 messages.")
   )
   (lib_symbols)
   (no_connect_markers)

@@ -1,5 +1,5 @@
 /**
- * can-RW — Firmware Entry Point
+ * can-rw — Firmware Entry Point
  * Author : leogoca
  * Created: 2026-05-11
  */
@@ -8,7 +8,7 @@
 
 void setup() {
     Serial.begin(115200);
-    Serial.println("Hello from can-RW!");
+    Serial.println("Hello from can-rw!");
 }
 
 void loop() {

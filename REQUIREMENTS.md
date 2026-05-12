@@ -1,6 +1,6 @@
-# Requirements — can-RW
+# Requirements — can-rw
 
-> A devise made for reading and writting CAN bus SAEJ1939 messages.
+> A can bus reader and writter device that can read SAEJ1939 messages.
 
 ---
 

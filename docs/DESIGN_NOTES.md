@@ -1,9 +1,9 @@
-# Design Notes — can-RW
+# Design Notes — can-rw
 
 > Engineering decisions, trade-offs, and open questions.
 
 **Author:** leogoca
-**Project:** can-RW
+**Project:** can-rw
 **Date:** 2026-05-11
 
 ---
