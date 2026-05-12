@@ -1,0 +1,23 @@
+(fp_lib_table
+  (version 7)
+  ; --------------------------------------------------------------------
+  ; Project-specific footprint libraries
+  ; ${KIPRJMOD} resolves to the directory containing the .kicad_pro file.
+  ; All paths are RELATIVE.
+  ;
+  ; Footprint libraries are .pretty DIRECTORIES, not single files.
+  ; KiCad scans the directory for .kicad_mod files automatically.
+  ;
+  ; To add a new footprint library:
+  ;   1. Create: hardware/libraries/footprints/my_parts.pretty/
+  ;   2. Add .kicad_mod files inside it.
+  ;   3. Copy a (lib ...) block below and update name + uri.
+  ; --------------------------------------------------------------------
+  (lib
+    (name "can-rw_footprints")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/../../libraries/footprints/project_footprints.pretty")
+    (options "")
+    (descr "Project-specific PCB footprints for can-RW")
+  )
+)

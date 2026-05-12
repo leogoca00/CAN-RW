@@ -1,0 +1,19 @@
+(sym_lib_table
+  (version 7)
+  ; --------------------------------------------------------------------
+  ; Project-specific symbol libraries
+  ; ${KIPRJMOD} resolves to the directory containing the .kicad_pro file.
+  ; All paths are RELATIVE — the project works on any machine after cloning.
+  ;
+  ; To add a new library:
+  ;   1. Drop the .kicad_sym file into hardware/libraries/symbols/
+  ;   2. Copy one of the (lib ...) blocks below and update name + uri.
+  ; --------------------------------------------------------------------
+  (lib
+    (name "can-rw_symbols")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/../../libraries/symbols/project_symbols.kicad_sym")
+    (options "")
+    (descr "Project-specific schematic symbols for can-RW")
+  )
+)

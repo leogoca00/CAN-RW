@@ -1,0 +1,21 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "00000000-0000-0000-0000-000000000001")
+  (paper "A4")
+  (title_block
+    (title "can-RW")
+    (date "2026-05-11")
+    (rev "v0.1")
+    (company "leogoca")
+    (comment 1 "A devise made for reading and writting CAN bus SAEJ1939 messages.")
+  )
+  (lib_symbols)
+  (no_connect_markers)
+  (wire_segments)
+  (bus_segments)
+  (junctions)
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)
